@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriTech - Smart Farming Dashboard</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= AUTH / LOGIN PAGE ================= -->
+    <div class="login-container" id="loginPage">
+        <div class="main">
+
+            <!-- LEFT CONTENT (Top-Left Aligned) -->
+            <section class="left-content">
+                <!-- Brand Header -->
+                <div class="brand">
+                    <div class="brand-logo-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="brand-text">
+                        <h1>Agri <span>Tech</span></h1>
+                        <p>Smart Farming. Better Tomorrow.</p>
+                    </div>
+                </div>
+
+                <!-- Hero Section -->
+                <div class="hero">
+                    <h2>
+                        Technology<br>
+                        Empowering <span>Agriculture</span><br>
+                        for a Sustainable Future.
+                    </h2>
+                    <div class="hero-line"></div>
+                    <p>
+                        Real-time monitoring, automation and AI driven
+                        insights to maximize productivity and protect
+                        what matters most.
+                    </p>
+                </div>
+
+                <!-- Features Cards -->
+                <div class="features-panel">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <span>Smart<br>Monitoring</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <span>Automated<br>Irrigation</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <span>AI Based<br>Insights</span>
+                    </div>
+
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <span>Secure &<br>Reliable</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- WEATHER PANEL -->
+            <div class="weather-panel">
+                <div class="weather-col">
+                    <div class="weather-meta">
+                        <strong>28°C</strong>
+                        <small>Partly Cloudy</small>
+                    </div>
+                </div>
+
+                <div class="weather-col">
+                    <div class="weather-icon drop">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <div class="weather-meta">
+                        <strong>62%</strong>
+                        <small>Soil Moisture</small>
+                    </div>
+                </div>
+
+                <div class="weather-col">
+                    <div class="weather-icon temp">
+                        <i class="fas fa-temperature-high"></i>
+                    </div>
+                    <div class="weather-meta">
+                        <strong>28°C</strong>
+                        <small>Temperature</small>
+                    </div>
+                </div>
+
+                <div class="weather-col">
+                    <div class="weather-icon wind">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="weather-meta">
+                        <strong>65%</strong>
+                        <small>Humidity</small>
+                    </div>
+                    <div class="weather-sprout-accent"></div>
+                </div>
+            </div>
+
+            <!-- LOGIN CARD (RIGHT SIDE) -->
+            <div class="login-card-wrapper">
+                <div class="login-card">
+                    <!-- Watermark leaf accents inside card -->
+                    <div class="card-leaf-wm top-left">🍃</div>
+                    <div class="card-leaf-wm bottom-right">🍃</div>
+
+                    <!-- Header Title -->
+                    <div class="login-card-header">
+                        <h2>Agri <span>Tech</span></h2>
+                        <div class="assistant-subtitle">
+                            <span class="sub-leaf">🍃</span>
+                            <span>Intelligent Farming Assistant</span>
+                            <span class="sub-leaf">🍃</span>
+                        </div>
+                    </div>
+
+                    <!-- Tabs -->
+                    <div class="login-tabs">
+                        <button type="button" class="tab-button active" data-tab="login">
+                            <i class="far fa-user"></i> Login
+                        </button>
+                        <button type="button" class="tab-button" data-tab="signup">
+                            <i class="fas fa-user-plus"></i> Create Account
+                        </button>
+                    </div>
+
+                    <!-- Forms Container -->
+                    <div class="forms-container">
+                        <!-- LOGIN FORM -->
+                        <form class="login-form active" id="loginForm">
+                            <div class="form-group">
+                                <label for="loginEmail">Email Address</label>
+                                <div class="input-box">
+                                    <i class="far fa-envelope input-icon"></i>
+                                    <input type="email" id="loginEmail" placeholder="Enter your email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="loginPassword">Password</label>
+                                <div class="input-box">
+                                    <i class="fas fa-lock input-icon"></i>
+                                    <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                                    <button type="button" class="password-toggle" id="loginPasswordToggle">
+                                        <i class="far fa-eye-slash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-options">
+                                <label class="checkbox-container">
+                                    <input type="checkbox" id="rememberMe">
+                                    <span class="checkmark"></span>
+                                    Remember me
+                                </label>
+                                <a href="#" class="forgot-password" id="forgotPasswordLink">Forgot Password?</a>
+                            </div>
+
+                            <button type="submit" class="login-btn">
+                                <i class="fas fa-leaf"></i> Login
+                            </button>
+
+                            <div class="divider">
+                                <span>or continue with</span>
+                                <div class="divider-sprout"></div>
+                            </div>
+
+                            <div class="social-buttons">
+                                <button type="button" class="social-btn google">
+                                    <svg width="16" height="16" viewBox="0 0 24 24">
+                                        <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                                        <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                                        <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.06H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.94l2.85-2.22.81-.63z"/>
+                                        <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84c.87-2.6 3.3-4.52 6.16-4.52z"/>
+                                    </svg>
+                                    Continue with Google
+                                </button>
+                                <button type="button" class="social-btn facebook">
+                                    <i class="fab fa-facebook" style="color: #1877F2; font-size: 16px;"></i>
+                                    Continue with Facebook
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- SIGNUP FORM -->
+                        <form class="login-form" id="signupForm">
+                            <div class="form-group">
+                                <label for="signupName">Full Name</label>
+                                <div class="input-box">
+                                    <i class="far fa-user input-icon"></i>
+                                    <input type="text" id="signupName" placeholder="Enter your full name" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="signupEmail">Email Address</label>
+                                <div class="input-box">
+                                    <i class="far fa-envelope input-icon"></i>
+                                    <input type="email" id="signupEmail" placeholder="Enter your email" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="signupPassword">Password</label>
+                                <div class="input-box">
+                                    <i class="fas fa-lock input-icon"></i>
+                                    <input type="password" id="signupPassword" placeholder="Create a password" required>
+                                    <button type="button" class="password-toggle" id="signupPasswordToggle">
+                                        <i class="far fa-eye-slash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="confirmPassword">Confirm Password</label>
+                                <div class="input-box">
+                                    <i class="fas fa-lock input-icon"></i>
+                                    <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+                                    <button type="button" class="password-toggle" id="confirmPasswordToggle">
+                                        <i class="far fa-eye-slash"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="farmSize">Farm Size (acres)</label>
+                                <div class="input-box">
+                                    <i class="fas fa-tractor input-icon"></i>
+                                    <input type="number" id="farmSize" placeholder="Enter farm size in acres" min="1" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="farmType">Farm Type</label>
+                                <div class="input-box">
+                                    <i class="fas fa-seedling input-icon"></i>
+                                    <select id="farmType" required>
+                                        <option value="">Select farm type</option>
+                                        <option value="crop">Crop Farming</option>
+                                        <option value="livestock">Livestock Farming</option>
+                                        <option value="mixed">Mixed Farming</option>
+                                        <option value="organic">Organic Farming</option>
+                                        <option value="hydroponic">Hydroponic Farming</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-options">
+                                <label class="checkbox-container">
+                                    <input type="checkbox" id="agreeTerms" required>
+                                    <span class="checkmark"></span>
+                                    I agree to the <a href="#" class="forgot-password">Terms</a> & <a href="#" class="forgot-password">Privacy Policy</a>
+                                </label>
+                            </div>
+
+                            <button type="submit" class="login-btn">
+                                <i class="fas fa-user-plus"></i> Create Account
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Security Banner -->
+                    <div class="security-banner">
+                        <div class="security-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="security-text">
+                            <strong>Your data is 100% secure with us.</strong>
+                            <p>We respect your privacy and protect your information.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Global Footer -->
+            <footer class="page-footer">
+                <p>© 2026 AgriTech. All rights reserved.</p>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Loading Spinner -->
+    <div class="loading-spinner" id="loadingSpinner">
+        <div class="spinner"></div>
+        <p>Authenticating...</p>
+    </div>
+
+    <!-- FORGOT PASSWORD MODAL -->
+    <div class="fp-overlay" id="forgotPasswordOverlay">
+        <div class="fp-modal">
+            <div class="fp-leaf-wm fp-leaf-tl">🍃</div>
+            <div class="fp-leaf-wm fp-leaf-br">🍃</div>
+
+            <button class="fp-close" id="fpClose" type="button" aria-label="Close">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <div class="fp-header">
+                <div class="fp-icon-ring">
+                    <i class="fas fa-lock"></i>
+                </div>
+                <h2>Reset Password</h2>
+                <p class="fp-subtitle">Secure your <span>Agri Tech</span> account</p>
+            </div>
+
+            <div class="fp-steps">
+                <div class="fp-step active" id="fpStep1Dot">
+                    <div class="fp-step-dot"><i class="fas fa-envelope"></i></div>
+                    <span>Email</span>
+                </div>
+                <div class="fp-step-line"></div>
+                <div class="fp-step" id="fpStep2Dot">
+                    <div class="fp-step-dot"><i class="fas fa-shield-alt"></i></div>
+                    <span>Verify</span>
+                </div>
+                <div class="fp-step-line"></div>
+                <div class="fp-step" id="fpStep3Dot">
+                    <div class="fp-step-dot"><i class="fas fa-key"></i></div>
+                    <span>Reset</span>
+                </div>
+            </div>
+
+            <!-- STEP 1 — Enter Email -->
+            <div class="fp-panel active" id="fpPanel1">
+                <p class="fp-desc">Enter your registered email address and we'll send you a 6-digit verification code.</p>
+                <div class="fp-form-group">
+                    <label for="fpEmail">Email Address</label>
+                    <div class="fp-input-box">
+                        <i class="far fa-envelope fp-input-icon"></i>
+                        <input type="email" id="fpEmail" placeholder="Enter your email address" autocomplete="email">
+                    </div>
+                    <p class="fp-error" id="fpEmailError"></p>
+                </div>
+                <button class="fp-btn" id="fpSendOtpBtn" type="button">
+                    <i class="fas fa-paper-plane"></i> Send OTP
+                </button>
+                <p class="fp-back-link">Remembered your password? <a href="#" id="fpBackToLogin">Sign In</a></p>
+            </div>
+
+            <!-- STEP 2 — Enter OTP -->
+            <div class="fp-panel" id="fpPanel2">
+                <p class="fp-desc">We sent a 6-digit code to <strong id="fpEmailDisplay"></strong>. Enter it below.</p>
+
+                <div class="fp-demo-hint" id="fpDemoHint">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Demo OTP: <strong id="fpDemoOtpDisplay">------</strong></span>
+                </div>
+
+                <div class="fp-otp-wrap">
+                    <input class="fp-otp-input" type="text" maxlength="1" id="otp1" inputmode="numeric">
+                    <input class="fp-otp-input" type="text" maxlength="1" id="otp2" inputmode="numeric">
+                    <input class="fp-otp-input" type="text" maxlength="1" id="otp3" inputmode="numeric">
+                    <input class="fp-otp-input" type="text" maxlength="1" id="otp4" inputmode="numeric">
+                    <input class="fp-otp-input" type="text" maxlength="1" id="otp5" inputmode="numeric">
+                    <input class="fp-otp-input" type="text" maxlength="1" id="otp6" inputmode="numeric">
+                </div>
+                <p class="fp-error" id="fpOtpError"></p>
+                <div class="fp-resend-row">
+                    <span id="fpCountdown" class="fp-countdown">Resend in <strong>60s</strong></span>
+                    <a href="#" class="fp-resend-link" id="fpResendLink" style="display:none;">Resend OTP</a>
+                </div>
+                <button class="fp-btn" id="fpVerifyOtpBtn" type="button">
+                    <i class="fas fa-check-circle"></i> Verify Code
+                </button>
+                <p class="fp-back-link"><a href="#" id="fpBackStep1">← Change Email</a></p>
+            </div>
+
+            <!-- STEP 3 — New Password -->
+            <div class="fp-panel" id="fpPanel3">
+                <p class="fp-desc">Create a strong new password for your account.</p>
+                <div class="fp-form-group">
+                    <label for="fpNewPassword">New Password</label>
+                    <div class="fp-input-box">
+                        <i class="fas fa-lock fp-input-icon"></i>
+                        <input type="password" id="fpNewPassword" placeholder="Create new password">
+                        <button type="button" class="fp-eye-btn" id="fpNewPassToggle"><i class="far fa-eye-slash"></i></button>
+                    </div>
+                    <div class="fp-strength-wrap">
+                        <div class="fp-strength-bar" id="fpStrengthBar">
+                            <div class="fp-strength-fill" id="fpStrengthFill"></div>
+                        </div>
+                        <span class="fp-strength-label" id="fpStrengthLabel"></span>
+                    </div>
+                </div>
+                <div class="fp-form-group">
+                    <label for="fpConfirmPassword">Confirm Password</label>
+                    <div class="fp-input-box">
+                        <i class="fas fa-lock fp-input-icon"></i>
+                        <input type="password" id="fpConfirmPassword" placeholder="Confirm new password">
+                        <button type="button" class="fp-eye-btn" id="fpConfPassToggle"><i class="far fa-eye-slash"></i></button>
+                    </div>
+                    <p class="fp-error" id="fpPassError"></p>
+                </div>
+                <button class="fp-btn" id="fpResetBtn" type="button">
+                    <i class="fas fa-shield-alt"></i> Reset Password
+                </button>
+            </div>
+
+            <!-- STEP 4 — Success -->
+            <div class="fp-panel" id="fpPanelSuccess">
+                <div class="fp-success-icon">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h3 class="fp-success-title">Password Reset!</h3>
+                <p class="fp-desc">Your password has been changed successfully. You can now sign in with your new password.</p>
+                <button class="fp-btn fp-btn-success" id="fpGoLoginBtn" type="button">
+                    <i class="fas fa-sign-in-alt"></i> Back to Sign In
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= MAIN DASHBOARD PAGE ================= -->
+    <div class="app-container" id="dashboardPage" style="display: none;">
+        <!-- LEFT SIDEBAR -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-logo">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div class="brand-text">
+                    <h2>AgriTech</h2>
+                    <span>Smart Farming - Better Tomorrow</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <i class="fa-solid fa-table-cells-large"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-cloud-sun"></i>
+                    <span>Weather</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-wheat-awn"></i>
+                    <span>Crops</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-droplet"></i>
+                    <span>Smart Irrigation</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-flask"></i>
+                    <span>Soil Health</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-eye"></i>
+                    <span>AI Crop Monitoring</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-bug"></i>
+                    <span>Disease Detection</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    <span>Recommendations</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <span>Market Prices</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Farm Analytics</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-microchip"></i>
+                    <span>Devices (IoT)</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <span>Farming Calendar</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-file-invoice"></i>
+                    <span>Reports</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-promo">
+                <div class="promo-content">
+                    <i class="fa-solid fa-seedling promo-icon"></i>
+                    <h3>Grow Today<br>For a Greener<br>Tomorrow</h3>
+                    <p>"Technology in the hands of farmers can change the world."</p>
+                </div>
+                <button class="promo-btn"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-wrapper">
+            <!-- TOP NAVBAR -->
+            <header class="navbar">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search crops, weather, market prices, recommendations...">
+                </div>
+
+                <div class="nav-actions">
+                    <button class="icon-btn theme-toggle"><i class="fa-regular fa-sun"></i></button>
+                    <button class="icon-btn theme-mode"><i class="fa-solid fa-moon"></i></button>
+                    <button class="icon-btn notification-btn">
+                        <i class="fa-regular fa-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                    <div class="lang-selector">
+                        <span>English</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="user-profile">
+                        <div class="avatar" id="userAvatar">B</div>
+                        <div class="user-info">
+                            <span class="user-name" id="userNameDisplay">Welcome, Bangaram</span>
+                            <span class="user-role">Farmer | Premium Plan</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- HERO BANNER -->
+            <section class="hero-banner">
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <div class="greeting-section">
+                        <h1>Good Morning, 👋</h1>
+                        <p class="subtitle">Smarter Farming, Healthier Crops, Brighter Futures.</p>
+                        <p class="quote">"Technology grows what tomorrow needs."</p>
+                    </div>  
+                </div>
+            </section>
+
+            <!-- KPI METRICS ROW -->
+            <section class="kpi-grid">
+                <!-- KPI 1 -->
+                <div class="kpi-card">
+                    <div class="kpi-icon red-bg"><i class="fa-solid fa-temperature-half"></i></div>
+                    <div class="kpi-details">
+                        <span class="kpi-title">Temperature</span>
+                        <div class="kpi-value-group">
+                            <span class="kpi-value">28.5°C</span>
+                            <span class="kpi-trend up"><i class="fa-solid fa-arrow-up"></i> +2.3°</span>
+                        </div>
+                        <span class="kpi-status">Normal (25° - 32°)</span>
+                    </div>
+                    <svg class="sparkline red" viewBox="0 0 100 30">
+                        <path d="M0,15 Q25,5 50,20 T100,10" fill="none" stroke="#EF4444" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <!-- KPI 2 -->
+                <div class="kpi-card">
+                    <div class="kpi-icon blue-bg"><i class="fa-solid fa-droplet"></i></div>
+                    <div class="kpi-details">
+                        <span class="kpi-title">Soil Moisture</span>
+                        <div class="kpi-value-group">
+                            <span class="kpi-value">42%</span>
+                            <span class="kpi-trend down"><i class="fa-solid fa-arrow-down"></i> -5%</span>
+                        </div>
+                        <span class="kpi-status">Optimal (40% - 60%)</span>
+                    </div>
+                    <svg class="sparkline blue" viewBox="0 0 100 30">
+                        <path d="M0,10 Q25,25 50,15 T100,20" fill="none" stroke="#3B82F6" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <!-- KPI 3 -->
+                <div class="kpi-card">
+                    <div class="kpi-icon green-bg"><i class="fa-solid fa-flask"></i></div>
+                    <div class="kpi-details">
+                        <span class="kpi-title">pH Level</span>
+                        <div class="kpi-value-group">
+                            <span class="kpi-value">6.8</span>
+                            <span class="kpi-badge green-badge">Stable</span>
+                        </div>
+                        <span class="kpi-status">Ideal (6.0 - 7.0)</span>
+                    </div>
+                    <svg class="sparkline green" viewBox="0 0 100 30">
+                        <path d="M0,20 Q25,10 50,15 T100,12" fill="none" stroke="#10B981" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <!-- KPI 4 -->
+                <div class="kpi-card">
+                    <div class="kpi-icon dark-green-bg"><i class="fa-solid fa-leaf"></i></div>
+                    <div class="kpi-details">
+                        <span class="kpi-title">Crop Health</span>
+                        <div class="kpi-value-group">
+                            <span class="kpi-value">82%</span>
+                            <span class="kpi-trend up"><i class="fa-solid fa-arrow-up"></i> +3%</span>
+                        </div>
+                        <span class="kpi-status">Good Condition</span>
+                    </div>
+                    <svg class="sparkline green" viewBox="0 0 100 30">
+                        <path d="M0,25 Q25,12 50,22 T100,5" fill="none" stroke="#059669" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <!-- KPI 5 -->
+                <div class="kpi-card">
+                    <div class="kpi-icon stone-bg"><i class="fa-solid fa-map"></i></div>
+                    <div class="kpi-details">
+                        <span class="kpi-title">Cultivated Land</span>
+                        <div class="kpi-value-group">
+                            <span class="kpi-value">15.6</span>
+                            <span class="kpi-trend up"><i class="fa-solid fa-arrow-up"></i> +2.1</span>
+                        </div>
+                        <span class="kpi-status">Acres</span>
+                    </div>
+                    <svg class="sparkline stone" viewBox="0 0 100 30">
+                        <path d="M0,12 Q25,22 50,16 T100,20" fill="none" stroke="#78716c" stroke-width="2"/>
+                    </svg>
+                </div>
+
+                <!-- KPI 6 -->
+                <div class="kpi-card npk-card">
+                    <div class="kpi-icon purple-bg"><i class="fa-solid fa-vial"></i></div>
+                    <div class="kpi-details full-width">
+                        <span class="kpi-title">NPK (Soil Nutrients)</span>
+                        <div class="npk-grid">
+                            <div class="npk-item">
+                                <span class="npk-label">N</span>
+                                <span class="npk-val">65 mg/kg</span>
+                                <span class="npk-status">Optimal</span>
+                            </div>
+                            <div class="npk-item">
+                                <span class="npk-label">P</span>
+                                <span class="npk-val">42 mg/kg</span>
+                                <span class="npk-status">Optimal</span>
+                            </div>
+                            <div class="npk-item">
+                                <span class="npk-label">K</span>
+                                <span class="npk-val">72 mg/kg</span>
+                                <span class="npk-status">Optimal</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MIDDLE DASHBOARD GRID -->
+            <section class="dashboard-grid middle-grid">
+                <!-- AI Crop Monitoring -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title"><i class="fa-solid fa-eye green-icon"></i> AI Crop Monitoring</h3>
+                            <p class="card-sub">Live analysis from field cameras & sensors</p>
+                        </div>
+                        <i class="fa-solid fa-ellipsis-vertical options-icon"></i>
+                    </div>
+                    <div class="crop-monitoring-body">
+                        <div class="crop-image-wrapper">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRP-qfSHmF9pmpMCanXMbbKWw9S5lek1GtHvTZvlAccfw&s=10" alt="Crop Field">
+                            <div class="detection-box">
+                                <span class="detect-tag"><i class="fa-solid fa-check"></i> Healthy Crop</span>
+                            </div>
+                        </div>
+                        <div class="crop-health-gauge">
+                            <div class="radial-progress" style="--value:94;">
+                                <div class="inner-circle">
+                                    <span class="score">94%</span>
+                                </div>
+                            </div>
+                            <span class="gauge-label">Overall Crop Health</span>
+                            <span class="gauge-status"><i class="fa-solid fa-check"></i> Healthy</span>
+                            <a href="#" class="card-btn-link">View Details &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Weather Forecast -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title"><i class="fa-solid fa-cloud-sun blue-icon"></i> Weather Forecast</h3>
+                            <p class="card-sub">5-Day Forecast for Your Location</p>
+                        </div>
+                        <a href="#" class="link-btn">View Forecast &rarr;</a>
+                    </div>
+                    <div class="forecast-strip">
+                        <div class="day-col">
+                            <span class="day">Mon</span>
+                            <i class="fa-solid fa-sun icon-yellow"></i>
+                            <span class="day-temp">27°C</span>
+                            <span class="rain-prob"><i class="fa-solid fa-droplet"></i> 10%</span>
+                        </div>
+                        <div class="day-col">
+                            <span class="day">Tue</span>
+                            <i class="fa-solid fa-cloud-sun icon-yellow"></i>
+                            <span class="day-temp">28°C</span>
+                            <span class="rain-prob"><i class="fa-solid fa-droplet"></i> 10%</span>
+                        </div>
+                        <div class="day-col">
+                            <span class="day">Wed</span>
+                            <i class="fa-solid fa-sun icon-yellow"></i>
+                            <span class="day-temp">27°C</span>
+                            <span class="rain-prob"><i class="fa-solid fa-droplet"></i> 0%</span>
+                        </div>
+                        <div class="day-col">
+                            <span class="day">Thu</span>
+                            <i class="fa-solid fa-sun icon-yellow"></i>
+                            <span class="day-temp">27°C</span>
+                            <span class="rain-prob"><i class="fa-solid fa-droplet"></i> 0%</span>
+                        </div>
+                        <div class="day-col">
+                            <span class="day">Fri</span>
+                            <i class="fa-solid fa-cloud-sun icon-yellow"></i>
+                            <span class="day-temp">28°C</span>
+                            <span class="rain-prob"><i class="fa-solid fa-droplet"></i> 10%</span>
+                        </div>
+                    </div>
+                    <div class="weather-alert-box">
+                        <i class="fa-solid fa-seedling"></i>
+                        <span>No heavy rain expected this week. Irrigation can be scheduled normally.</span>
+                    </div>
+                </div>
+
+                <!-- Soil Conditions -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title"><i class="fa-solid fa-flask dark-green-icon"></i> Soil Conditions</h3>
+                            <p class="card-sub">Live soil parameters from sensors</p>
+                        </div>
+                        <a href="#" class="link-btn">View Details &rarr;</a>
+                    </div>
+                    <div class="soil-bars-list">
+                        <div class="soil-bar-item">
+                            <span class="param-name">Moisture</span>
+                            <div class="bar-container"><div class="bar-fill blue" style="width: 42%;"></div></div>
+                            <span class="param-val">42%</span>
+                            <span class="param-target">Optimal 40% - 60%</span>
+                        </div>
+                        <div class="soil-bar-item">
+                            <span class="param-name">pH Level</span>
+                            <div class="bar-container"><div class="bar-fill teal" style="width: 68%;"></div></div>
+                            <span class="param-val">6.8</span>
+                            <span class="param-target">Optimal 6.0 - 7.0</span>
+                        </div>
+                        <div class="soil-bar-item">
+                            <span class="param-name">Nitrogen (N)</span>
+                            <div class="bar-container"><div class="bar-fill orange" style="width: 65%;"></div></div>
+                            <span class="param-val">65%</span>
+                            <span class="param-target">Optimal 60% - 80%</span>
+                        </div>
+                        <div class="soil-bar-item">
+                            <span class="param-name">Phosphorus (P)</span>
+                            <div class="bar-container"><div class="bar-fill purple" style="width: 58%;"></div></div>
+                            <span class="param-val">58%</span>
+                            <span class="param-target">Optimal 50% - 70%</span>
+                        </div>
+                        <div class="soil-bar-item">
+                            <span class="param-name">Potassium (K)</span>
+                            <div class="bar-container"><div class="bar-fill pink" style="width: 72%;"></div></div>
+                            <span class="param-val">72%</span>
+                            <span class="param-target">Optimal 70% - 90%</span>
+                        </div>
+                        <div class="soil-bar-item">
+                            <span class="param-name">Calcium (Ca)</span>
+                            <div class="bar-container"><div class="bar-fill blue-light" style="width: 75%;"></div></div>
+                            <span class="param-val">75%</span>
+                            <span class="param-target">Optimal 70% - 90%</span>
+                        </div>
+                        <div class="soil-bar-item">
+                            <span class="param-name">Magnesium (Mg)</span>
+                            <div class="bar-container"><div class="bar-fill cyan" style="width: 68%;"></div></div>
+                            <span class="param-val">68%</span>
+                            <span class="param-target">Optimal 60% - 85%</span>
+                        </div>
+                        <div class="soil-bar-item">
+                            <span class="param-name">Sulfur (S)</span>
+                            <div class="bar-container"><div class="bar-fill blue" style="width: 62%;"></div></div>
+                            <span class="param-val">62%</span>
+                            <span class="param-target">Optimal 60% - 75%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Smart Irrigation Control -->
+                <div class="card">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title"><i class="fa-solid fa-droplet green-icon"></i> Smart Irrigation Control</h3>
+                        </div>
+                        <span class="status-pill green"><i class="fa-solid fa-circle"></i> Auto Mode</span>
+                    </div>
+                    <div class="irrigation-body">
+                        <div class="pump-control-row">
+                            <span>Pump Control</span>
+                            <div class="segmented-control">
+                                <button class="segment active">ON</button>
+                                <button class="segment">OFF</button>
+                                <button class="segment">AUTO</button>
+                            </div>
+                        </div>
+
+                        <div class="status-banner green-light">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Currently ON</strong>
+                                <p>Soil moisture is low. Irrigation running automatically.</p>
+                            </div>
+                        </div>
+
+                        <div class="schedule-row">
+                            <i class="fa-solid fa-calendar"></i>
+                            <div class="sched-text">
+                                <strong>Next Schedule</strong>
+                                <span>Today, 06:00 AM (30 mins)</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right arrow"></i>
+                        </div>
+
+                        <div class="water-metrics-grid">
+                            <div class="water-box">
+                                <i class="fa-solid fa-droplet"></i>
+                                <div>
+                                    <label>Water Usage</label>
+                                    <strong>120 L Today</strong>
+                                </div>
+                            </div>
+                            <div class="water-box">
+                                <i class="fa-solid fa-faucet-drip"></i>
+                                <div>
+                                    <label>Water Tank</label>
+                                    <strong>75%</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOWER DASHBOARD GRID -->
+            <section class="dashboard-grid lower-grid">
+                <!-- AI Detection Alerts -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title"><i class="fa-solid fa-triangle-exclamation orange-icon"></i> AI Detection Alerts</h3>
+                        <a href="#" class="link-btn">View All &rarr;</a>
+                    </div>
+                    <div class="alerts-list">
+                        <div class="alert-item red-border">
+                            <div class="alert-icon red"><i class="fa-solid fa-bug"></i></div>
+                            <div class="alert-info">
+                                <strong>Pest Detected</strong>
+                                <p>Aphids detected in sector B2</p>
+                                <span class="time">2 hours ago</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+                        <div class="alert-item green-border">
+                            <div class="alert-icon green"><i class="fa-solid fa-seedling"></i></div>
+                            <div class="alert-info">
+                                <strong>Growth Milestone</strong>
+                                <p>Flowering stage in sector C3</p>
+                                <span class="time">5 hours ago</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+                        <div class="alert-item orange-border">
+                            <div class="alert-icon orange"><i class="fa-solid fa-triangle-exclamation"></i></div>
+                            <div class="alert-info">
+                                <strong>Nutrient Deficiency</strong>
+                                <p>Low Nitrogen detected in sector A1</p>
+                                <span class="time">8 hours ago</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+                        <div class="alert-item blue-border">
+                            <div class="alert-icon blue"><i class="fa-solid fa-cloud-sun"></i></div>
+                            <div class="alert-info">
+                                <strong>Weather Alert</strong>
+                                <p>High temperature expected tomorrow</p>
+                                <span class="time">12 hours ago</span>
+                            </div>
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Field Map & IoT Devices -->
+                <div class="card-iot">
+                    <div class="card-header">
+                        <div>
+                            <h3 class="card-title"><i class="fa-solid fa-map-location-dot green-icon"></i> Field Map & IoT Devices</h3>
+                            <p class="card-sub">Live status of your farm</p>
+                        </div>
+                        <a href="#" class="link-btn">View Map &rarr;</a>
+                    </div>
+                    <div class="field-map-container">
+                        <div class="map-graphic">
+                            <div class="plot plot-a1"><span>A1</span><br><small>Wheat</small></div>
+                            <div class="plot plot-a2"><span>A2</span><br><small>Rice</small></div>
+                            <div class="plot plot-b2"><span>B2</span><br><small>Cotton</small></div>
+                            <div class="plot plot-c1"><span>C1</span><br><small>Tomato</small></div>
+                            <div class="plot plot-c2"><span>C2</span><br><small>Maize</small></div>
+                            <div class="plot plot-c3"><span>C3</span><br><small>Tomato</small></div>
+
+                            <div class="map-controls">
+                                <button><i class="fa-solid fa-plus"></i></button>
+                                <button><i class="fa-solid fa-minus"></i></button>
+                                <button><i class="fa-solid fa-layer-group"></i></button>
+                            </div>
+                        </div>
+                        <div class="map-legend">
+                            <span><i class="fa-solid fa-square green"></i> Healthy</span>
+                            <span><i class="fa-solid fa-square yellow"></i> Attention</span>
+                            <span><i class="fa-solid fa-square red"></i> Alert</span>
+                            <span><i class="fa-solid fa-circle sensor"></i> Sensor</span>
+                            <span><i class="fa-solid fa-droplet blue"></i> Irrigation</span>
+                        </div>
+                    </div>
+                </div>
+
+      <div class="right-stack">
+
+    <div class="my-timeline-card">
+
+        <div class="my-timeline-header">
+            <div>
+                <h3 class="my-timeline-title">
+                    <i class="fa-solid fa-timeline"></i>
+                    Crop Growth Timeline
+                </h3>
+
+                <p class="my-timeline-sub">
+                    Current Stage: <strong>Flowering (Day 45)</strong>
+                </p>
+            </div>
+
+            <a href="#" class="my-timeline-link">
+                View Details &rarr;
+            </a>
+        </div>
+
+        <div class="my-growth-line">
+
+            <div class="my-growth-item done">
+                <div class="my-growth-symbol">🌱</div>
+                <div class="my-growth-name">Sowing</div>
+                <div class="my-growth-day">Day 0</div>
+            </div>
+
+            <div class="my-growth-item done">
+                <div class="my-growth-symbol">🌿</div>
+                <div class="my-growth-name">Germination</div>
+                <div class="my-growth-day">Day 7</div>
+            </div>
+
+            <div class="my-growth-item done">
+                <div class="my-growth-symbol">🌾</div>
+                <div class="my-growth-name">Vegetative</div>
+                <div class="my-growth-day">Day 20</div>
+            </div>
+
+            <div class="my-growth-item current">
+                <div class="my-growth-symbol">🌻</div>
+                <div class="my-growth-name">Flowering</div>
+                <div class="my-growth-day">Day 45</div>
+            </div>
+
+            <div class="my-growth-item">
+                <div class="my-growth-symbol">🍅</div>
+                <div class="my-growth-name">Fruiting</div>
+                <div class="my-growth-day">Day 70</div>
+            </div>
+
+            <div class="my-growth-item">
+                <div class="my-growth-symbol">🌾</div>
+                <div class="my-growth-name">Harvest</div>
+                <div class="my-growth-day">Day 100</div>
+            </div>
+
+        </div>
+
+        <div class="my-progress">
+            <div class="my-progress-fill"></div>
+            <span class="my-progress-text">45% Completed</span>
+        </div>
+
+    </div>
+<!-- AI Recommendation -->
+                    <div class="card ai-recommendation-card">
+                        <div class="ai-recommendation-body">
+                            <div class="ai-badge-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                            <div class="ai-text">
+                                <strong>AI Recommendation</strong>
+                                <p> consider applying organic fertilizer for better yield.</p>
+                            </div>
+                            <i class="fa-solid fa-chevron-right arrow-icon"></i>
+                        </div>
+                    </div>
+</div>
+
+                <!-- Market Prices -->
+                <div class="card market-prices-card">
+                    <div class="card-header">
+                        <h3 class="card-title"><i class="fa-solid fa-chart-line green-icon"></i> Market Prices</h3>
+                        <a href="#" class="link-btn">View Market &rarr;</a>
+                    </div>
+                    <div class="market-list">
+                        <div class="market-item">
+                            <div class="crop-info">
+                                <i class="fa-solid fa-bowl-rice icon"></i>
+                                <span>Rice</span>
+                            </div>
+                            <span class="price">₹2,200 / quintal</span>
+                            <span class="trend up"><i class="fa-solid fa-arrow-up"></i> 2%</span>
+                        </div>
+                        <div class="market-item">
+                            <div class="crop-info">
+                                <i class="fa-solid fa-wheat-awn icon"></i>
+                                <span>Wheat</span>
+                            </div>
+                            <span class="price">₹2,150 / quintal</span>
+                            <span class="trend up"><i class="fa-solid fa-arrow-up"></i> 1%</span>
+                        </div>
+                        <div class="market-item">
+                            <div class="crop-info">
+                                <i class="fa-solid fa-disease icon"></i>
+                                <span>Cotton</span>
+                            </div>
+                            <span class="price">₹6,800 / quintal</span>
+                            <span class="trend down"><i class="fa-solid fa-arrow-down"></i> 1%</span>
+                        </div>
+                        <div class="market-item">
+    <div class="crop-info">
+        <i class="fa-solid fa-leaf icon"></i>
+        <span>Sugarcane</span>
+    </div>
+    <span class="price">₹3,400 / quintal</span>
+    <span class="trend up"><i class="fa-solid fa-arrow-up"></i> 2%</span>
+</div>
+                        <div class="market-item">
+                            <div class="crop-info">
+                                <i class="fa-solid fa-seedling icon"></i>
+                                <span>Maize</span>
+                            </div>
+                            <span class="price">₹1,850 / quintal</span>
+                            <span class="trend up"><i class="fa-solid fa-arrow-up"></i> 3%</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BOTTOM QUICK ACTIONS -->
+            <section class="bottom-actions">
+                <div class="action-card">
+                    <i class="fa-solid fa-robot"></i>
+                    <div>
+                        <strong>AI Assistant</strong>
+                        <p>Ask anything</p>
+                    </div>
+                </div>
+                <div class="action-card">
+                    <i class="fa-solid fa-bug"></i>
+                    <div>
+                        <strong>Disease Detection</strong>
+                        <p>Upload leaf image</p>
+                    </div>
+                </div>
+                <div class="action-card">
+                    <i class="fa-solid fa-leaf"></i>
+                    <div>
+                        <strong>Crop Recommendation</strong>
+                        <p>Get AI suggestions</p>
+                    </div>
+                </div>
+                <div class="action-card">
+                    <i class="fa-solid fa-calculator"></i>
+                    <div>
+                        <strong>Profit Estimator</strong>
+                        <p>Calculate returns</p>
+                    </div>
+                </div>
+                <div class="action-card">
+                    <i class="fa-solid fa-file-arrow-down"></i>
+                    <div>
+                        <strong>Download Report</strong>
+                        <p>PDF / Excel</p>
+                    </div>
+                </div>
+                <div class="action-card">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    <div>
+                        <strong>Farming Calendar</strong>
+                        <p>Plan your activities</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <span>© 2026 AgriTech. All rights reserved.</span>
+                <span class="quote">"Happy Farmers. Healthy Food. Sustainable Future."</span>
+                <div class="footer-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Help & Support</a>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
